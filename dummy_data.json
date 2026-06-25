@@ -1,0 +1,40 @@
+{
+  "soulmate": [
+    {
+      "name": "John",
+      "location": "Kenya",
+      "about": "Farmer"
+    }
+  ],
+  "land": [
+    {
+      "title": "2 acres",
+      "location": "Nakuru",
+      "price": 500000
+    }
+  ],
+  "seeds": [
+    {
+      "name": "Maize",
+      "origin": "Kenya"
+    }
+  ],
+  "breeds": [
+    {
+      "name": "Friesian",
+      "origin": "Netherlands"
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Farm Manager",
+      "location": "Nairobi"
+    }
+  ],
+  "volunteers": [
+    {
+      "name": "Alice",
+      "skill": "Irrigation"
+    }
+  ]
+}
